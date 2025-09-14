@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+supabase
+openai>=1.30.0
+yfinance
+pydantic
